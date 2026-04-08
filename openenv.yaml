@@ -1,0 +1,4 @@
+name: InventoryManagement
+version: 1.0.0
+description: A real-world supply chain environment managing daily inventory levels against stochastic demand.
+entry_point: env.inventory_env:InventoryEnv
